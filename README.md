@@ -30,4 +30,6 @@ Reads `/input/<id>/cube.txt` (54-letter Kociemba facelet string) and writes
 ## License
 
 MIT. The two-phase core derives from the bounty kit's MIT-licensed baseline;
-see `NOTICE` for attribution.
+see [vendor/two-phase/NOTICE](vendor/two-phase/NOTICE) and
+[vendor/two-phase/LICENSE](vendor/two-phase/LICENSE) for attribution and its
+license.
